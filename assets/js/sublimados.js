@@ -13,7 +13,7 @@ catalogoSublimados.push(
         precio: 180,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/playeras/playera1.png`
+        img: `./assets/img/playeras/playera1.webp`
     },
     {
         id: `sub-nuevo-2`,
@@ -23,13 +23,13 @@ catalogoSublimados.push(
         precio: 450,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/hoodies/hoodie1.png`
+        img: `./assets/img/hoodies/hoodie1.webp`
     },
 );
  ... (tus demás bucles de playeras, hoodies, etc.)*/
 
 
-//Esferas navideñas (esfera-basica.jpeg y esfera-decorada.jpeg)
+//Esferas navideñas (esfera-basica.webp y esfera-decorada.webp)
 catalogoSublimados.push(
     {
         id: `sub-producto-navideño-1`,
@@ -39,7 +39,7 @@ catalogoSublimados.push(
         precio: 50,
         usaTalla: false,
         esPrenda: false,
-        img: `./assets/img/productos-navideños/esfera1-basica.jpeg`
+        img: `./assets/img/productos-navideños/esfera1-basica.webp`
     },
     {
         id: `sub-producto-navideño-2`,
@@ -49,7 +49,7 @@ catalogoSublimados.push(
         precio: 65,
         usaTalla: false,
         esPrenda: false,
-        img: `./assets/img/productos-navideños/esfera2-decorada.jpeg`
+        img: `./assets/img/productos-navideños/esfera2-decorada.webp`
     },
     {
         id: `sub-producto-navideño-3`,
@@ -59,7 +59,7 @@ catalogoSublimados.push(
         precio: "Queda a cotización, dependiendo del diseño",
         usaTalla: false,
         esPrenda: false,
-        img: `./assets/img/productos-navideños/esfera3-navideñas.jpeg`
+        img: `./assets/img/productos-navideños/esfera3-navideñas.webp`
     }
     
 );
@@ -72,7 +72,7 @@ catalogoSublimados.push(
         precio: 799,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/playeras/parejas/ppromo1.png`
+        img: `./assets/img/playeras/parejas/ppromo1.webp`
     },
     {
         id: `sub-parejas-2`,
@@ -82,11 +82,11 @@ catalogoSublimados.push(
         precio: 799,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/playeras/parejas/ppromo2.png`
+        img: `./assets/img/playeras/parejas/ppromo2.webp`
     },
     
 );
-//Hoodies nuevas (hoodie12.png a hoodie20.png)
+//Hoodies nuevas (hoodie12.webp a hoodie20.webp)
 for (let i = 12; i <= 20; i++) {
     catalogoSublimados.push({
         id: `sub-hoodie-${i}`,
@@ -96,10 +96,10 @@ for (let i = 12; i <= 20; i++) {
         precio: 450,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/hoodies/hoodie${i}.png`
+        img: `./assets/img/hoodies/hoodie${i}.webp`
     });
 }
-// Playeras nuevas (playera12.png a playera31.png)
+// Playeras nuevas (playera12.webp a playera31.webp)
 for (let i = 13; i <= 31; i++) {
     catalogoSublimados.push({
         id: `sub-playera-${i}`,
@@ -109,11 +109,11 @@ for (let i = 13; i <= 31; i++) {
         precio: 180,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/playeras/playera${i}.png`
+        img: `./assets/img/playeras/playera${i}.webp`
     });
 }
 
-// 1. Playeras (playera1.png a playera12.png)
+// 1. Playeras (playera1.webp a playera12.webp)
 for (let i = 1; i <= 12; i++) {
     catalogoSublimados.push({
         id: `sub-playera-${i}`,
@@ -123,11 +123,11 @@ for (let i = 1; i <= 12; i++) {
         precio: 180,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/playeras/playera${i}.png`
+        img: `./assets/img/playeras/playera${i}.webp`
     });
 }
 
-// 2. Hoodies (hoodie1.png a hoodie11.png)
+// 2. Hoodies (hoodie1.webp a hoodie11.webp)
 for (let i = 1; i <= 11; i++) {
     catalogoSublimados.push({
         id: `sub-hoodie-${i}`,
@@ -137,11 +137,11 @@ for (let i = 1; i <= 11; i++) {
         precio: 450,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/hoodies/hoodie${i}.png`
+        img: `./assets/img/hoodies/hoodie${i}.webp`
     });
 }
 
-// 3. Playeras Polo (carpeta polo: playera1.png a playera10.png)
+// 3. Playeras Polo (carpeta polo: playera1.webp a playera10.webp)
 for (let i = 1; i <= 10; i++) {
     catalogoSublimados.push({
         id: `sub-polo-${i}`,
@@ -151,11 +151,11 @@ for (let i = 1; i <= 10; i++) {
         precio: 220,
         usaTalla: true,
         esPrenda: true,
-        img: `./assets/img/polo/playera${i}.png`
+        img: `./assets/img/polo/playera${i}.webp`
     });
 }
 
-// 4. Tazas (taza1.png a taza11.png)
+// 4. Tazas (taza1.webp a taza11.webp)
 for (let i = 1; i <= 11; i++) {
     catalogoSublimados.push({
         id: `sub-taza-${i}`,
@@ -164,11 +164,11 @@ for (let i = 1; i <= 11; i++) {
         etiqueta: 'Taza Personalizada',
         precio: 80,
         usaTalla: false,
-        img: `./assets/img/tazas/taza${i}.png`
+        img: `./assets/img/tazas/taza${i}.webp`
     });
 }
 
-// 5. Tote Bags (totebag1.png a totebag9.png)
+// 5. Tote Bags (totebag1.webp a totebag9.webp)
 for (let i = 1; i <= 9; i++) {
     catalogoSublimados.push({
         id: `sub-totebag-${i}`,
@@ -177,11 +177,11 @@ for (let i = 1; i <= 9; i++) {
         etiqueta: 'Tote Bag',
         precio: 120,
         usaTalla: false,
-        img: `./assets/img/totebags/totebag${i}.png`
+        img: `./assets/img/totebags/totebag${i}.webp`
     });
 }
 
-// 6. Gorras (gorra1.png a gorra4.png)
+// 6. Gorras (gorra1.webp a gorra4.webp)
 for (let i = 1; i <= 4; i++) {
     catalogoSublimados.push({
         id: `sub-gorra-${i}`,
@@ -191,7 +191,7 @@ for (let i = 1; i <= 4; i++) {
         precio: 150,
         usaTalla: false,
         esPrenda: true,
-        img: `./assets/img/gorras/gorra${i}.png`
+        img: `./assets/img/gorras/gorra${i}.webp`
     });
 }
 
@@ -470,6 +470,6 @@ function enviarPedidoWhatsAppSublimados() {
         mensaje += `• *${it.quantity}x* ${it.name} - $${subtotal} MXN\n`;
     });
     mensaje += `\n*Total a pagar: $${total} MXN*`;
-    const url = `https://wa.me/523221395546?text=${encodeURIComponent(mensaje)}`;
+    const url = `https://wa.me/${(typeof CROMA_WHATSAPP !== "undefined") ? CROMA_WHATSAPP : "523221699890"}?text=${encodeURIComponent(mensaje)}`;
     window.open(url, '_blank');
 }

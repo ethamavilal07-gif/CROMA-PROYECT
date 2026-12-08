@@ -4,24 +4,24 @@ const products = [
         id: 7,
         name: "Esfera Navideña Personalizada",
         price: 50,
-        image: "assets/img/productos-navideños/esfera1-basica.jpeg",
+        image: "assets/img/productos-navideños/esfera1-basica.webp",
         description: "Dale un toque mágico y único a tu arbolito de Navidad con nuestras esferas personalizadas. Perfectas para incluir nombres, pequeñas frases o dedicatorias especiales.",
         sizes: ["Única"],
         colors: ["Predeterminado"],
         gallery: [
-            "assets/img/productos-navideños/esfera1-basica.jpeg"
+            "assets/img/productos-navideños/esfera1-basica.webp"
         ]
     },
     {
         id: 8,
         name: "Esfera Navideña Decorada",
         price: 65,
-        image: "assets/img/productos-navideños/esfera2-decorada.jpeg",
+        image: "assets/img/productos-navideños/esfera2-decorada.webp",
         description: "Dale un toque mágico y único a tu arbolito de Navidad con nuestras esferas personalizadas. Perfectas para incluir nombres, pequeñas frases o dedicatorias especiales.",
         sizes: ["Única"],
         colors: ["Predeterminado"],
         gallery: [
-            "assets/img/productos-navideños/esfera2-decorada.jpeg"
+            "assets/img/productos-navideños/esfera2-decorada.webp"
             
         ]
     },
@@ -29,57 +29,57 @@ const products = [
         id: 9,
         name: "Esfera Navideña Especial",
         price: "Queda a cotización, dependiendo del diseño",
-        image: "assets/img/productos-navideños/esfera3-navideñas.jpeg",
+        image: "assets/img/productos-navideños/esfera3-navideñas.webp",
         description: "Dale un toque mágico y único a tu arbolito de Navidad con nuestras esferas personalizadas. Perfectas para incluir nombres, pequeñas frases o dedicatorias especiales.",
         sizes: ["Única"],
         colors: ["Predeterminado"],
         gallery: [
-            "assets/img/productos-navideños/esfera3-navideñas.jpeg"
+            "assets/img/productos-navideños/esfera3-navideñas.webp"
         ]
     },
     {
         id: 1,
         name: "Playera Básico Personalizada",
         price: 180,
-        image: "assets/img/playera.png",
+        image: "assets/img/playera.webp",
         description: "Playera cómoda y versátil, perfecta para llevar el diseño que tú quieras. Puedes enviarnos tu imagen, ilustración o idea y nosotros nos encargamos de personalizarla para crear una prenda única y a tu estilo.",
         sizes: ["CH", "M", "G", "XG", "2XG"],
         colors: ["Negro", "Blanco", "Azul Marino", "Gris"],
         gallery: [
-            "assets/img/playeras/playera1.png",
-            "assets/img/playeras/playera2.png",
-            "assets/img/playeras/playera3.png",
-            "assets/img/playeras/playera4.png",
-            "assets/img/playeras/playera5.png",
-            "assets/img/playeras/playera6.png",
-            "assets/img/playeras/playera7.png",
-            "assets/img/playeras/playera8.png",
-            "assets/img/playeras/playera9.png",
-            "assets/img/playeras/playera10.png",
-            "assets/img/playeras/playera11.png",
-            "assets/img/playeras/playera12.png"
+            "assets/img/playeras/playera1.webp",
+            "assets/img/playeras/playera2.webp",
+            "assets/img/playeras/playera3.webp",
+            "assets/img/playeras/playera4.webp",
+            "assets/img/playeras/playera5.webp",
+            "assets/img/playeras/playera6.webp",
+            "assets/img/playeras/playera7.webp",
+            "assets/img/playeras/playera8.webp",
+            "assets/img/playeras/playera9.webp",
+            "assets/img/playeras/playera10.webp",
+            "assets/img/playeras/playera11.webp",
+            "assets/img/playeras/playera12.webp"
         ]
     },
     {
         id: 2,
         name: "Hoodie Personalizable",
         price: 450,
-        image: "assets/img/hoodie.png",
+        image: "assets/img/hoodie.webp",
         description: "Hoodie cómoda y versátil, perfecta para llevar el diseño que tú quieras. Puedes enviarnos tu imagen, ilustración o idea y nosotros nos encargamos de personalizarla para crear una prenda única.",
         sizes: ["CH", "M", "G", "XG"],
         colors: ["Beige", "Negro", "Blanco"],
         gallery: [
-            "assets/img/hoodies/hoodie1.png",
-            "assets/img/hoodies/hoodie2.png",
-            "assets/img/hoodies/hoodie3.png",
-            "assets/img/hoodies/hoodie4.png",
-            "assets/img/hoodies/hoodie5.png",
-            "assets/img/hoodies/hoodie6.png",
-            "assets/img/hoodies/hoodie7.png",
-            "assets/img/hoodies/hoodie8.png",
-            "assets/img/hoodies/hoodie9.png",
-            "assets/img/hoodies/hoodie10.png",
-            "assets/img/hoodies/hoodie11.png"
+            "assets/img/hoodies/hoodie1.webp",
+            "assets/img/hoodies/hoodie2.webp",
+            "assets/img/hoodies/hoodie3.webp",
+            "assets/img/hoodies/hoodie4.webp",
+            "assets/img/hoodies/hoodie5.webp",
+            "assets/img/hoodies/hoodie6.webp",
+            "assets/img/hoodies/hoodie7.webp",
+            "assets/img/hoodies/hoodie8.webp",
+            "assets/img/hoodies/hoodie9.webp",
+            "assets/img/hoodies/hoodie10.webp",
+            "assets/img/hoodies/hoodie11.webp"
             
         ]
     },
@@ -87,77 +87,77 @@ const products = [
         id: 3,
         name: "Taza Personalizada",
         price: 80,
-        image: "assets/img/taza.png",
+        image: "assets/img/taza.webp",
         description: "Taza ideal para darle un toque único a tus momentos favoritos. Elige el diseño que a ti te guste, envíanos tu imagen, ilustración, frase o idea y nosotros la plasmamos en tu taza.",
         sizes: ["Única (11 oz)"],
         colors: ["Blanca"],
         gallery: [
-            "assets/img/tazas/taza1.png",
-            "assets/img/tazas/taza2.png",
-            "assets/img/tazas/taza3.png",
-            "assets/img/tazas/taza4.png",
-            "assets/img/tazas/taza5.png",
-            "assets/img/tazas/taza6.png",
-            "assets/img/tazas/taza7.png",
-            "assets/img/tazas/taza8.png",
-            "assets/img/tazas/taza9.png",
-            "assets/img/tazas/taza10.png",
-            "assets/img/tazas/taza11.png"
+            "assets/img/tazas/taza1.webp",
+            "assets/img/tazas/taza2.webp",
+            "assets/img/tazas/taza3.webp",
+            "assets/img/tazas/taza4.webp",
+            "assets/img/tazas/taza5.webp",
+            "assets/img/tazas/taza6.webp",
+            "assets/img/tazas/taza7.webp",
+            "assets/img/tazas/taza8.webp",
+            "assets/img/tazas/taza9.webp",
+            "assets/img/tazas/taza10.webp",
+            "assets/img/tazas/taza11.webp"
         ]
     },
     {
         id: 4,
         name: "Gorra Personalizada",
         price: 150,
-        image: "assets/img/gorra.png",
+        image: "assets/img/gorra.webp",
         description: "Gorra cómoda y versátil, perfecta para complementar cualquier outfit y darle un toque único a tu estilo. Puedes enviarnos el diseño que más te agrade y nosotros lo personalizamos.",
         sizes: ["Ajustable"],
         colors: ["Negro", "Blanco/Negro"],
         gallery: [
-            "assets/img/gorras/gorra1.png",
-            "assets/img/gorras/gorra2.png",
-            "assets/img/gorras/gorra3.png",
-            "assets/img/gorras/gorra4.png"
+            "assets/img/gorras/gorra1.webp",
+            "assets/img/gorras/gorra2.webp",
+            "assets/img/gorras/gorra3.webp",
+            "assets/img/gorras/gorra4.webp"
         ]
     },
     {
         id: 5,
         name: "Tote Bag Personalizada",
         price: 150,
-        image: "assets/img/totebag.png",
+        image: "assets/img/totebag.webp",
         description: "Tote Bag práctica, cómoda y versátil, perfecta para llevar tus cosas y darle un toque único a tu estilo. Puedes enviarnos el diseño que a ti más te guste y nosotros lo plasmamos.",
         sizes: ["Estándar"],
         colors: ["Crudo/Beige"],
         gallery: [
-            "assets/img/totebags/totebag1.png",
-            "assets/img/totebags/totebag2.png",
-            "assets/img/totebags/totebag3.png",
-            "assets/img/totebags/totebag4.png",
-            "assets/img/totebags/totebag5.png",
-            "assets/img/totebags/totebag6.png",
-            "assets/img/totebags/totebag7.png",
-            "assets/img/totebags/totebag8.png",
-            "assets/img/totebags/totebag9.png"
+            "assets/img/totebags/totebag1.webp",
+            "assets/img/totebags/totebag2.webp",
+            "assets/img/totebags/totebag3.webp",
+            "assets/img/totebags/totebag4.webp",
+            "assets/img/totebags/totebag5.webp",
+            "assets/img/totebags/totebag6.webp",
+            "assets/img/totebags/totebag7.webp",
+            "assets/img/totebags/totebag8.webp",
+            "assets/img/totebags/totebag9.webp"
         ]
     },
     {
         id: 6,
         name: "Playera De Poliéster Personalizada",
         price: 300,
-        image: "assets/img/polo.png",
+        image: "assets/img/polo.webp",
         description: "Playera ligera, cómoda y resistente, ideal para personalizar con diseños únicos. Su tela de poliéster permite una buena impresión de colores y detalles, además de ser una opción práctica para el uso diario, eventos, equipos o uniformes.",
         sizes: ["CH", "M", "G", "XG", "2XG"],
         colors: ["Negro, Gris, Blanco, Rojo, Marino, Royal"],
         gallery: [
-            "assets/img/polo/playera1.png",
-            "assets/img/polo/playera2.png",
-            "assets/img/polo/playera3.png",
-            "assets/img/polo/playera4.png",
-            "assets/img/polo/playera5.png",
-            "assets/img/polo/playera6.png",
-            "assets/img/polo/playera7.png",
-            "assets/img/polo/playera8.png",
-            "assets/img/polo/playera9.png"
+            "assets/img/polo/playera1.webp",
+            "assets/img/polo/playera2.webp",
+            "assets/img/polo/playera3.webp",
+            "assets/img/polo/playera4.webp",
+            "assets/img/polo/playera5.webp",
+            "assets/img/polo/playera6.webp",
+            "assets/img/polo/playera7.webp",
+            "assets/img/polo/playera8.webp",
+            "assets/img/polo/playera9.webp"
 
             
         ]
@@ -200,7 +200,7 @@ function renderHomeProducts(productList = products) {
         card.style.cursor = 'pointer';
         card.innerHTML = `
             <div onclick="goToCustomizer(${p.id})">
-                <img src="${p.image}" alt="${p.name}" class="product-img">
+                <img src="${p.image}" alt="${p.name}" class="product-img" loading="lazy">
                 <h3>${p.name}</h3>
                 <p class="product-price">${typeof p.price === 'number' ? `$${p.price} MXN` : p.price}</p>
             </div>
@@ -222,7 +222,7 @@ function renderFullCatalog() {
         card.style = 'display: flex; flex-direction: column; justify-content: space-between; height: 100%; padding: 20px; text-align: center;';
         card.innerHTML = `
             <div>
-                <img src="${p.image}" alt="${p.name}" class="product-img" style="max-height: 200px; object-fit: contain; margin-bottom: 15px;">
+                <img src="${p.image}" alt="${p.name}" class="product-img" loading="lazy" style="max-height: 200px; object-fit: contain; margin-bottom: 15px;">
                 <h3 style="margin-bottom: 8px;">${p.name}</h3>
                 <p class="product-price" style="font-weight: 600; color: #6b1d2f; font-size: 1.2rem; margin-bottom: 10px;">${typeof p.price === 'number' ? `$${p.price} MXN` : p.price}</p>
                 <p style="font-size: 0.85rem; color: #555; text-align: justify; line-height: 1.4; margin-bottom: 15px;">${p.description}</p>
@@ -281,41 +281,41 @@ function renderProductDetailPage() {
         let pName = "Producto Sublimado";
         let pPrice = 180;
         let pSizes = ["CH", "M", "G", "XG", "2XG"];
-        let imgUrl = `./assets/img/playeras/playera${num}.png`;
+        let imgUrl = `./assets/img/playeras/playera${num}.webp`;
 
         // Asignar nombre, precio y ruta exacta según la categoría del ID
         if (cat === 'parejas' || cat === 'pareja') {
             pName = `Playera para parejas Diseño ${num}`;
             pPrice = 799;
-            imgUrl = `./assets/img/playeras/parejas/ppromo${num}.png`;
+            imgUrl = `./assets/img/playeras/parejas/ppromo${num}.webp`;
         } else if (cat === 'playera' || cat === 'nuevo') {
             pName = `Playera Sublimada Diseño #${num}`;
             pPrice = 180;
-            imgUrl = `./assets/img/playeras/playera${num}.png`;
+            imgUrl = `./assets/img/playeras/playera${num}.webp`;
         } else if (cat === 'hoodie') {
             pName = `Hoodie Sublimada Diseño #${num}`;
             pPrice = 450;
             pSizes = ["CH", "M", "G", "XG"];
-            imgUrl = `./assets/img/hoodies/hoodie${num}.png`;
+            imgUrl = `./assets/img/hoodies/hoodie${num}.webp`;
         } else if (cat === 'polo') {
             pName = `Playera Polo Sublimada #${num}`;
             pPrice = 220;
-            imgUrl = `./assets/img/polo/playera${num}.png`;
+            imgUrl = `./assets/img/polo/playera${num}.webp`;
         } else if (cat === 'taza') {
             pName = `Taza Sublimada Diseño #${num}`;
             pPrice = 80;
             pSizes = ["Única (11 oz)"];
-            imgUrl = `./assets/img/tazas/taza${num}.png`;
+            imgUrl = `./assets/img/tazas/taza${num}.webp`;
         } else if (cat === 'totebag') {
             pName = `Tote Bag Sublimada #${num}`;
             pPrice = 120;
             pSizes = ["Estándar"];
-            imgUrl = `./assets/img/totebags/totebag${num}.png`;
+            imgUrl = `./assets/img/totebags/totebag${num}.webp`;
         } else if (cat === 'gorra') {
             pName = `Gorra Sublimada #${num}`;
             pPrice = 150;
             pSizes = ["Ajustable"];
-            imgUrl = `./assets/img/gorras/gorra${num}.png`;
+            imgUrl = `./assets/img/gorras/gorra${num}.webp`;
         } else if (idLimpio.includes('navideno') || idLimpio.includes('navideño') || idLimpio.includes('navidaño') || idLimpio.includes('esfera') || cat === 'producto') {
             // LÓGICA DEFINITIVA PARA ESFERAS NAVIDEÑAS
             pSizes = ["Única"];
@@ -323,19 +323,19 @@ function renderProductDetailPage() {
             if (num === '1') {
                 pName = `Esfera Navideña Básica`;
                 pPrice = 50;
-                imgUrl = `./assets/img/productos-navideños/esfera1-basica.jpeg`;
+                imgUrl = `./assets/img/productos-navideños/esfera1-basica.webp`;
             } else if (num === '2') {
                 pName = `Esfera Navideña Decorada`;
                 pPrice = 65;
-                imgUrl = `./assets/img/productos-navideños/esfera2-decorada.jpeg`;
+                imgUrl = `./assets/img/productos-navideños/esfera2-decorada.webp`;
             } else if (num === '3') {
                 pName = `Esfera Navideña Especial (A cotizar)`;
                 pPrice = "Queda a cotización, dependiendo del diseño";
-                imgUrl = `./assets/img/productos-navideños/esfera3-navideñas.jpeg`;
+                imgUrl = `./assets/img/productos-navideños/esfera3-navideñas.webp`;
             } else {
                 pName = `Producto Navideño #${num}`;
                 pPrice = 50;
-                imgUrl = `./assets/img/productos-navideños/esfera${num}.jpeg`; 
+                imgUrl = `./assets/img/productos-navideños/esfera${num}.webp`; 
             }
         }
 
@@ -552,7 +552,7 @@ function renderProductDetailPage() {
                 else updatePriceDisplay(product.price);
             }
             if (esBasica && !esSublimado) {
-                if (val === "Tipo Polo") document.getElementById('detail-img').src = './assets/img/polo/playera10.png';
+                if (val === "Tipo Polo") document.getElementById('detail-img').src = './assets/img/polo/playera10.webp';
                 else document.getElementById('detail-img').src = product.image; 
             }
         };
@@ -645,6 +645,7 @@ function initializeGalleryCarousel() {
         item.style = "min-width: 180px; height: 180px; background: #fff; border-radius: 8px; border: 1px solid #eee; padding: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;";
 
         const image = document.createElement('img');
+        image.loading = 'lazy';
         image.src = imageUrl;
         image.alt = 'Muestra de trabajo';
         image.style = 'max-width: 100%; max-height: 100%; object-fit: contain;';
@@ -986,7 +987,7 @@ if (whatsappBtn) {
     whatsappBtn.addEventListener('click', () => {
         if (cart.length === 0) return showToast("Tu carrito está vacío.");
         
-        const phoneNumber = "523221699890";
+        const phoneNumber = (typeof CROMA_WHATSAPP !== "undefined") ? CROMA_WHATSAPP : "523221699890";
         let text = "¡Hola CROMA Project! Me interesa realizar el siguiente pedido:\n\n";
         
         cart.forEach((item, index) => {

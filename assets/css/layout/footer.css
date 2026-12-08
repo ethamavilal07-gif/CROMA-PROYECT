@@ -80,3 +80,87 @@
 }
 
 .main-footer h3 { color: #FFFFFF; margin-bottom: 5px; }
+/* Botón flotante de WhatsApp */
+.wa-float {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #25d366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    transition: transform 0.2s ease;
+}
+.wa-float:hover { transform: scale(1.1); }
+
+/* FOOTER CROMA (tonos tinto) */
+.croma-footer { background: #631d2e; color: #fff; font-family: 'Poppins', sans-serif; }
+.croma-footer a { color: #fff; text-decoration: none; }
+.croma-footer a:hover { text-decoration: underline; }
+.croma-footer-cta {
+    background: #4a1421;
+    padding: 16px 20px;
+    display: flex; align-items: center; justify-content: center;
+    gap: 16px; flex-wrap: wrap; text-align: center;
+}
+.croma-footer-cta span { font-weight: 600; font-size: 1rem; }
+.croma-footer-cta .cta-btn {
+    background: #fff; color: #631d2e !important;
+    padding: 9px 16px; border-radius: 8px;
+    font-weight: 600; font-size: 0.85rem;
+    display: inline-flex; align-items: center; gap: 8px;
+}
+.croma-footer-cta .cta-btn:hover { text-decoration: none; background: #f3e6e9; }
+.croma-footer-main {
+    max-width: 1100px; margin: 0 auto; padding: 30px 20px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 30px;
+}
+.croma-footer h3, .croma-footer h4 { margin: 0 0 10px; color: #fff; }
+.croma-footer h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; }
+.croma-footer h4 { font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.7; font-weight: 600; }
+.croma-footer p { margin: 0 0 12px; font-size: 0.88rem; opacity: 0.88; line-height: 1.5; }
+.croma-footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; }
+.croma-footer .social-wrapper {
+    display: inline-flex; list-style: none; flex-direction: row;
+    margin: 0; padding: 36px 0 0; gap: 14px;
+}
+.croma-footer .social-wrapper .icon {
+    position: relative; background: #fff; color: #631d2e;
+    border-radius: 50%; width: 46px; height: 46px; font-size: 18px;
+    display: flex; justify-content: center; align-items: center;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25); cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+.croma-footer .social-wrapper .icon a {
+    width: 100%; height: 100%; color: inherit;
+    display: flex; justify-content: center; align-items: center; border-radius: 50%;
+}
+.croma-footer .social-wrapper .icon a:hover { text-decoration: none; }
+.croma-footer .social-wrapper .tooltip {
+    position: absolute; top: 0; font-size: 13px; background: #fff; color: #fff;
+    padding: 5px 8px; border-radius: 5px; box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+    opacity: 0; pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+.croma-footer .social-wrapper .tooltip::before {
+    position: absolute; content: ""; height: 8px; width: 8px; background: #fff;
+    bottom: -3px; left: 50%; transform: translate(-50%) rotate(45deg);
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+.croma-footer .social-wrapper .icon:hover .tooltip { top: -42px; opacity: 1; }
+.croma-footer .social-wrapper .instagram:hover,
+.croma-footer .social-wrapper .instagram:hover .tooltip,
+.croma-footer .social-wrapper .instagram:hover .tooltip::before { background: #e4405f; color: #fff; }
+.croma-footer .social-wrapper .whatsapp:hover,
+.croma-footer .social-wrapper .whatsapp:hover .tooltip,
+.croma-footer .social-wrapper .whatsapp:hover .tooltip::before { background: #25d366; color: #fff; }
+.croma-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 14px 20px; font-size: 0.78rem; opacity: 0.85;
+    display: flex; justify-content: center; gap: 8px 22px; flex-wrap: wrap; text-align: center;
+}
